@@ -1,0 +1,275 @@
+Got it — I’ll convert your requirements into **PRD (Product Requirements Document)** and **SRS (Software Requirements Specification)** in a clean, professional format.
+
+---
+
+# 📄 **PRODUCT REQUIREMENTS DOCUMENT (PRD)**
+
+## **1. Product Overview**
+
+**Product Name:** Ganyashree Portfolio Website
+**Type:** Personal Portfolio Website
+**Target User:** Recruiters, hiring managers, and peers
+**Goal:** Showcase skills, projects, and professional profile of a BCA student
+
+---
+
+## **2. Objectives**
+
+* Build a strong online presence
+* Highlight technical and academic achievements
+* Provide easy access to resume and contact details
+* Ensure modern UI and responsive design
+
+---
+
+## **3. Features**
+
+### **3.1 Hero Section**
+
+* Display name: **Ganyashree**
+* Title: *BCA Student | Aspiring Software Developer*
+* Tagline describing passion and goals
+* CTA buttons:
+
+  * “View My Work”
+  * “Contact Me”
+
+---
+
+### **3.2 About Me Section**
+
+* Short introduction
+* Career goals
+* Educational background (BCA)
+* Interest in technology
+
+---
+
+### **3.3 Skills Section**
+
+Categories:
+
+* Programming Languages: Python, Java, C
+* Web Technologies: HTML, CSS, JavaScript
+* Tools: Git, VS Code
+
+UI Elements:
+
+* Icons or progress bars
+* Clean layout
+
+---
+
+### **3.4 Projects Section**
+
+Each project card includes:
+
+* Title
+* Description
+* Technologies used
+* Optional links (GitHub / Live Demo)
+
+Layout:
+
+* Grid-based
+* Hover animations
+
+---
+
+### **3.5 Resume Section**
+
+* Download Resume button (PDF)
+* Clearly visible and accessible
+
+---
+
+### **3.6 Contact Section**
+
+* Contact form:
+
+  * Name
+  * Email
+  * Message
+* Social links:
+
+  * LinkedIn
+  * GitHub
+  * Instagram (optional)
+
+---
+
+## **4. Design Requirements**
+
+* Minimal UI
+* Soft color palette (light blue, lavender, white)
+* Smooth animations (fade-in, hover effects)
+* Modern fonts (Poppins, Inter, Montserrat)
+
+---
+
+## **5. Non-Functional Requirements**
+
+* Fast loading time (<3 seconds)
+* Mobile responsiveness
+* Cross-browser compatibility
+* Accessibility (basic readability and contrast)
+
+---
+
+## **6. Success Metrics**
+
+* Page load speed
+* User engagement (time on site)
+* Resume downloads
+* Contact form submissions
+
+---
+
+# 📄 **SOFTWARE REQUIREMENTS SPECIFICATION (SRS)**
+
+## **1. Introduction**
+
+### **1.1 Purpose**
+
+This document defines the functional and non-functional requirements for developing the portfolio website of Ganyashree.
+
+### **1.2 Scope**
+
+The system is a responsive web application designed to present personal, academic, and project-related information.
+
+---
+
+## **2. Overall Description**
+
+### **2.1 Product Perspective**
+
+* Standalone web application
+* No heavy backend required (optional for contact form)
+
+### **2.2 User Classes**
+
+* Recruiters
+* Students/Peers
+* Visitors
+
+---
+
+## **3. Functional Requirements**
+
+### **FR1: Hero Section**
+
+* System shall display name, title, and tagline
+* System shall include CTA buttons
+
+---
+
+### **FR2: About Section**
+
+* System shall display user introduction
+* System shall include educational background and goals
+
+---
+
+### **FR3: Skills Section**
+
+* System shall display categorized skills
+* System shall visually represent skills (icons/progress bars)
+
+---
+
+### **FR4: Projects Section**
+
+* System shall display project cards
+* Each card shall include:
+
+  * Title
+  * Description
+  * Technologies
+  * Optional links
+
+---
+
+### **FR5: Resume Feature**
+
+* System shall allow users to download resume in PDF format
+
+---
+
+### **FR6: Contact Form**
+
+* System shall accept:
+
+  * Name
+  * Email
+  * Message
+* System shall allow submission of form
+
+---
+
+### **FR7: Social Links**
+
+* System shall include clickable social media links
+
+---
+
+## **4. Non-Functional Requirements**
+
+### **NFR1: Performance**
+
+* Page load time should be under 3 seconds
+
+### **NFR2: Responsiveness**
+
+* Must work on:
+
+  * Mobile
+  * Tablet
+  * Desktop
+
+---
+
+### **NFR3: Usability**
+
+* Simple navigation
+* Clean layout
+* Easy readability
+
+---
+
+### **NFR4: Compatibility**
+
+* Compatible with major browsers:
+
+  * Chrome
+  * Edge
+  * Firefox
+
+---
+
+### **NFR5: Security**
+
+* Basic form validation
+* Prevent spam (optional CAPTCHA)
+
+---
+
+## **5. System Design Constraints**
+
+* Built using HTML, CSS, JavaScript (or frameworks optional)
+* Lightweight design (no heavy dependencies required)
+
+---
+
+## **6. Future Enhancements**
+
+* Admin panel to update projects
+* Blog section
+* Dark mode toggle
+* Backend integration for contact form
+
+---
+
+If you want, I can next:
+✅ Turn this into a **PDF report**
+✅ Create a **PPT presentation**
+✅ Or build the **actual working website code (HTML/CSS/JS)**
